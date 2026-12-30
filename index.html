@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>All work · Workspace</title>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <details class="menu"><summary>Menu</summary>
+      <nav><a href="#" aria-current="page">All work</a><a href="#">Shoots</a><a href="#">Post</a><a href="#">Deliveries</a><a href="#">Admin</a><a href="#">Hiring</a></nav>
+    </details>
+    <div><h1>All work</h1><p id="summary">Loading…</p></div>
+    <button id="theme" type="button">Switch theme</button>
+  </header>
+  <div class="filters">
+    <input id="q" type="search" placeholder="Search title or ID" aria-label="Search title or ID">
+    <select id="client" aria-label="Client"></select>
+    <select id="person" aria-label="Owner"></select>
+    <select id="status" aria-label="Status"></select>
+    <select id="mode" aria-label="Demo data"><option value="normal">Demo: normal</option><option value="empty">Demo: empty</option><option value="over">Demo: 5x data</option></select>
+  </div>
+  <main id="board" aria-live="polite"></main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
